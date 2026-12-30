@@ -27,7 +27,7 @@ public class BankAccountExample {
         System.out.println("Balance:" + b1.getBalance());
 
         //trying to get negative balance
-        b1.setBalance(-2000)
+        b1.setBalance(-2000);
 
         //balance should remain unchanged
         System.out.println("Balance:" + b1.getBalance());
